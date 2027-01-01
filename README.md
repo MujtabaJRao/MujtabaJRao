@@ -11,7 +11,7 @@
 
 ### `Penetration Tester` · `RTL/FPGA Engineer` · `Arch Linux`
 
-*beginner pentester learning to break systems — with the intuition of someone who builds processors*
+*breaking systems with the intuition of someone who builds processors*
 
 [![HackerOne](https://img.shields.io/badge/HackerOne-grey?style=flat-square&logo=hackerone)](https://hackerone.com)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-grey?style=flat-square&logo=bugcrowd)](https://bugcrowd.com)
