@@ -99,9 +99,9 @@ Sim         GTKWave · Icarus Verilog
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MujtabaJRao&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff)
+![GitHub Stats](./stats/github-stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MujtabaJRao&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=58a6ff&text_color=8b949e)
+![Top Languages](./stats/top-langs.svg)
 
 </div>
 
